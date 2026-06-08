@@ -1,0 +1,24 @@
+# Virtual Environment
+.venv/
+env/
+venv/
+ENV/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local Database (SQLite)
+*.db
+ecommerce_analytics.db
+
+# Environment variables
+.env
+
+# OS Files
+.DS_Store
+Thumbs.db

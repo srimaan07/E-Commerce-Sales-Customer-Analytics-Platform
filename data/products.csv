@@ -1,0 +1,238 @@
+Product ID,Product Name,Category,Sub Category
+PROD-00001,iPhone 14 - v1,Technology,Phones
+PROD-00002,iPhone 14 - v2,Technology,Phones
+PROD-00003,iPhone 14 - v3,Technology,Phones
+PROD-00004,Samsung Galaxy S23 - v1,Technology,Phones
+PROD-00005,Samsung Galaxy S23 - v2,Technology,Phones
+PROD-00006,Samsung Galaxy S23 - v3,Technology,Phones
+PROD-00007,Google Pixel 7 - v1,Technology,Phones
+PROD-00008,Google Pixel 7 - v2,Technology,Phones
+PROD-00009,Google Pixel 7 - v3,Technology,Phones
+PROD-00010,OnePlus 11 - v1,Technology,Phones
+PROD-00011,OnePlus 11 - v2,Technology,Phones
+PROD-00012,OnePlus 11 - v3,Technology,Phones
+PROD-00013,Phone Case - v1,Technology,Phones
+PROD-00014,Phone Case - v2,Technology,Phones
+PROD-00015,Phone Case - v3,Technology,Phones
+PROD-00016,Wireless Charger - v1,Technology,Phones
+PROD-00017,Wireless Charger - v2,Technology,Phones
+PROD-00018,Wireless Charger - v3,Technology,Phones
+PROD-00019,Canon ImageRunner - v1,Technology,Copiers
+PROD-00020,Canon ImageRunner - v2,Technology,Copiers
+PROD-00021,Canon ImageRunner - v3,Technology,Copiers
+PROD-00022,HP LaserJet Enterprise - v1,Technology,Copiers
+PROD-00023,HP LaserJet Enterprise - v2,Technology,Copiers
+PROD-00024,HP LaserJet Enterprise - v3,Technology,Copiers
+PROD-00025,Brother Monochrome Copier - v1,Technology,Copiers
+PROD-00026,Brother Monochrome Copier - v2,Technology,Copiers
+PROD-00027,Brother Monochrome Copier - v3,Technology,Copiers
+PROD-00028,Xerox VersaLink - v1,Technology,Copiers
+PROD-00029,Xerox VersaLink - v2,Technology,Copiers
+PROD-00030,Xerox VersaLink - v3,Technology,Copiers
+PROD-00031,3D Printer - v1,Technology,Machines
+PROD-00032,3D Printer - v2,Technology,Machines
+PROD-00033,3D Printer - v3,Technology,Machines
+PROD-00034,Desktop CNC Router - v1,Technology,Machines
+PROD-00035,Desktop CNC Router - v2,Technology,Machines
+PROD-00036,Desktop CNC Router - v3,Technology,Machines
+PROD-00037,Label Maker - v1,Technology,Machines
+PROD-00038,Label Maker - v2,Technology,Machines
+PROD-00039,Label Maker - v3,Technology,Machines
+PROD-00040,Binding Machine - v1,Technology,Machines
+PROD-00041,Binding Machine - v2,Technology,Machines
+PROD-00042,Binding Machine - v3,Technology,Machines
+PROD-00043,Paper Shredder - v1,Technology,Machines
+PROD-00044,Paper Shredder - v2,Technology,Machines
+PROD-00045,Paper Shredder - v3,Technology,Machines
+PROD-00046,Logitech Wireless Mouse - v1,Technology,Accessories
+PROD-00047,Logitech Wireless Mouse - v2,Technology,Accessories
+PROD-00048,Logitech Wireless Mouse - v3,Technology,Accessories
+PROD-00049,Mechanical Keyboard - v1,Technology,Accessories
+PROD-00050,Mechanical Keyboard - v2,Technology,Accessories
+PROD-00051,Mechanical Keyboard - v3,Technology,Accessories
+PROD-00052,USB-C Hub - v1,Technology,Accessories
+PROD-00053,USB-C Hub - v2,Technology,Accessories
+PROD-00054,USB-C Hub - v3,Technology,Accessories
+PROD-00055,Laptop Stand - v1,Technology,Accessories
+PROD-00056,Laptop Stand - v2,Technology,Accessories
+PROD-00057,Laptop Stand - v3,Technology,Accessories
+PROD-00058,Webcam 1080p - v1,Technology,Accessories
+PROD-00059,Webcam 1080p - v2,Technology,Accessories
+PROD-00060,Webcam 1080p - v3,Technology,Accessories
+PROD-00061,Ergonomic Mesh Chair - v1,Furniture,Chairs
+PROD-00062,Ergonomic Mesh Chair - v2,Furniture,Chairs
+PROD-00063,Ergonomic Mesh Chair - v3,Furniture,Chairs
+PROD-00064,Executive Leather Chair - v1,Furniture,Chairs
+PROD-00065,Executive Leather Chair - v2,Furniture,Chairs
+PROD-00066,Executive Leather Chair - v3,Furniture,Chairs
+PROD-00067,Gaming Chair - v1,Furniture,Chairs
+PROD-00068,Gaming Chair - v2,Furniture,Chairs
+PROD-00069,Gaming Chair - v3,Furniture,Chairs
+PROD-00070,Drafting Stool - v1,Furniture,Chairs
+PROD-00071,Drafting Stool - v2,Furniture,Chairs
+PROD-00072,Drafting Stool - v3,Furniture,Chairs
+PROD-00073,Guest Chair - v1,Furniture,Chairs
+PROD-00074,Guest Chair - v2,Furniture,Chairs
+PROD-00075,Guest Chair - v3,Furniture,Chairs
+PROD-00076,Oak Dining Table - v1,Furniture,Tables
+PROD-00077,Oak Dining Table - v2,Furniture,Tables
+PROD-00078,Oak Dining Table - v3,Furniture,Tables
+PROD-00079,Adjustable Standing Desk - v1,Furniture,Tables
+PROD-00080,Adjustable Standing Desk - v2,Furniture,Tables
+PROD-00081,Adjustable Standing Desk - v3,Furniture,Tables
+PROD-00082,Conference Table - v1,Furniture,Tables
+PROD-00083,Conference Table - v2,Furniture,Tables
+PROD-00084,Conference Table - v3,Furniture,Tables
+PROD-00085,Coffee Table - v1,Furniture,Tables
+PROD-00086,Coffee Table - v2,Furniture,Tables
+PROD-00087,Coffee Table - v3,Furniture,Tables
+PROD-00088,Folding Table - v1,Furniture,Tables
+PROD-00089,Folding Table - v2,Furniture,Tables
+PROD-00090,Folding Table - v3,Furniture,Tables
+PROD-00091,5-Shelf Wood Bookcase - v1,Furniture,Bookcases
+PROD-00092,5-Shelf Wood Bookcase - v2,Furniture,Bookcases
+PROD-00093,5-Shelf Wood Bookcase - v3,Furniture,Bookcases
+PROD-00094,Metal Storage Rack - v1,Furniture,Bookcases
+PROD-00095,Metal Storage Rack - v2,Furniture,Bookcases
+PROD-00096,Metal Storage Rack - v3,Furniture,Bookcases
+PROD-00097,Corner Bookcase - v1,Furniture,Bookcases
+PROD-00098,Corner Bookcase - v2,Furniture,Bookcases
+PROD-00099,Corner Bookcase - v3,Furniture,Bookcases
+PROD-00100,Modular Shelving Unit - v1,Furniture,Bookcases
+PROD-00101,Modular Shelving Unit - v2,Furniture,Bookcases
+PROD-00102,Modular Shelving Unit - v3,Furniture,Bookcases
+PROD-00103,Desk Lamp - v1,Furniture,Furnishings
+PROD-00104,Desk Lamp - v2,Furniture,Furnishings
+PROD-00105,Desk Lamp - v3,Furniture,Furnishings
+PROD-00106,Area Rug - v1,Furniture,Furnishings
+PROD-00107,Area Rug - v2,Furniture,Furnishings
+PROD-00108,Area Rug - v3,Furniture,Furnishings
+PROD-00109,Wall Clock - v1,Furniture,Furnishings
+PROD-00110,Wall Clock - v2,Furniture,Furnishings
+PROD-00111,Wall Clock - v3,Furniture,Furnishings
+PROD-00112,Floor Mat - v1,Furniture,Furnishings
+PROD-00113,Floor Mat - v2,Furniture,Furnishings
+PROD-00114,Floor Mat - v3,Furniture,Furnishings
+PROD-00115,Picture Frame - v1,Furniture,Furnishings
+PROD-00116,Picture Frame - v2,Furniture,Furnishings
+PROD-00117,Picture Frame - v3,Furniture,Furnishings
+PROD-00118,Premium Printer Paper - v1,Office Supplies,Paper
+PROD-00119,Premium Printer Paper - v2,Office Supplies,Paper
+PROD-00120,Premium Printer Paper - v3,Office Supplies,Paper
+PROD-00121,Legal Pad - v1,Office Supplies,Paper
+PROD-00122,Legal Pad - v2,Office Supplies,Paper
+PROD-00123,Legal Pad - v3,Office Supplies,Paper
+PROD-00124,Notebook 3-Pack - v1,Office Supplies,Paper
+PROD-00125,Notebook 3-Pack - v2,Office Supplies,Paper
+PROD-00126,Notebook 3-Pack - v3,Office Supplies,Paper
+PROD-00127,Sticky Notes - v1,Office Supplies,Paper
+PROD-00128,Sticky Notes - v2,Office Supplies,Paper
+PROD-00129,Sticky Notes - v3,Office Supplies,Paper
+PROD-00130,Graph Paper - v1,Office Supplies,Paper
+PROD-00131,Graph Paper - v2,Office Supplies,Paper
+PROD-00132,Graph Paper - v3,Office Supplies,Paper
+PROD-00133,Colored Pencils - v1,Office Supplies,Art
+PROD-00134,Colored Pencils - v2,Office Supplies,Art
+PROD-00135,Colored Pencils - v3,Office Supplies,Art
+PROD-00136,Sketchbook - v1,Office Supplies,Art
+PROD-00137,Sketchbook - v2,Office Supplies,Art
+PROD-00138,Sketchbook - v3,Office Supplies,Art
+PROD-00139,Oil Paint Set - v1,Office Supplies,Art
+PROD-00140,Oil Paint Set - v2,Office Supplies,Art
+PROD-00141,Oil Paint Set - v3,Office Supplies,Art
+PROD-00142,Watercolor Markers - v1,Office Supplies,Art
+PROD-00143,Watercolor Markers - v2,Office Supplies,Art
+PROD-00144,Watercolor Markers - v3,Office Supplies,Art
+PROD-00145,Scissors - v1,Office Supplies,Art
+PROD-00146,Scissors - v2,Office Supplies,Art
+PROD-00147,Scissors - v3,Office Supplies,Art
+PROD-00148,3-Ring Binder - v1,Office Supplies,Binders
+PROD-00149,3-Ring Binder - v2,Office Supplies,Binders
+PROD-00150,3-Ring Binder - v3,Office Supplies,Binders
+PROD-00151,Sheet Protectors - v1,Office Supplies,Binders
+PROD-00152,Sheet Protectors - v2,Office Supplies,Binders
+PROD-00153,Sheet Protectors - v3,Office Supplies,Binders
+PROD-00154,Index Tab Dividers - v1,Office Supplies,Binders
+PROD-00155,Index Tab Dividers - v2,Office Supplies,Binders
+PROD-00156,Index Tab Dividers - v3,Office Supplies,Binders
+PROD-00157,Pocket Folders - v1,Office Supplies,Binders
+PROD-00158,Pocket Folders - v2,Office Supplies,Binders
+PROD-00159,Pocket Folders - v3,Office Supplies,Binders
+PROD-00160,Plastic Storage Bin - v1,Office Supplies,Storage
+PROD-00161,Plastic Storage Bin - v2,Office Supplies,Storage
+PROD-00162,Plastic Storage Bin - v3,Office Supplies,Storage
+PROD-00163,File Folder Box - v1,Office Supplies,Storage
+PROD-00164,File Folder Box - v2,Office Supplies,Storage
+PROD-00165,File Folder Box - v3,Office Supplies,Storage
+PROD-00166,Desktop Organizer - v1,Office Supplies,Storage
+PROD-00167,Desktop Organizer - v2,Office Supplies,Storage
+PROD-00168,Desktop Organizer - v3,Office Supplies,Storage
+PROD-00169,Drawer Drawer Units - v1,Office Supplies,Storage
+PROD-00170,Drawer Drawer Units - v2,Office Supplies,Storage
+PROD-00171,Drawer Drawer Units - v3,Office Supplies,Storage
+PROD-00172,Compact Refrigerator - v1,Office Supplies,Appliances
+PROD-00173,Compact Refrigerator - v2,Office Supplies,Appliances
+PROD-00174,Compact Refrigerator - v3,Office Supplies,Appliances
+PROD-00175,Microwave - v1,Office Supplies,Appliances
+PROD-00176,Microwave - v2,Office Supplies,Appliances
+PROD-00177,Microwave - v3,Office Supplies,Appliances
+PROD-00178,Coffee Maker - v1,Office Supplies,Appliances
+PROD-00179,Coffee Maker - v2,Office Supplies,Appliances
+PROD-00180,Coffee Maker - v3,Office Supplies,Appliances
+PROD-00181,Air Purifier - v1,Office Supplies,Appliances
+PROD-00182,Air Purifier - v2,Office Supplies,Appliances
+PROD-00183,Air Purifier - v3,Office Supplies,Appliances
+PROD-00184,Space Heater - v1,Office Supplies,Appliances
+PROD-00185,Space Heater - v2,Office Supplies,Appliances
+PROD-00186,Space Heater - v3,Office Supplies,Appliances
+PROD-00187,Stapler - v1,Office Supplies,Fasteners
+PROD-00188,Stapler - v2,Office Supplies,Fasteners
+PROD-00189,Stapler - v3,Office Supplies,Fasteners
+PROD-00190,Paper Clips - v1,Office Supplies,Fasteners
+PROD-00191,Paper Clips - v2,Office Supplies,Fasteners
+PROD-00192,Paper Clips - v3,Office Supplies,Fasteners
+PROD-00193,Binder Clips - v1,Office Supplies,Fasteners
+PROD-00194,Binder Clips - v2,Office Supplies,Fasteners
+PROD-00195,Binder Clips - v3,Office Supplies,Fasteners
+PROD-00196,Rubber Bands - v1,Office Supplies,Fasteners
+PROD-00197,Rubber Bands - v2,Office Supplies,Fasteners
+PROD-00198,Rubber Bands - v3,Office Supplies,Fasteners
+PROD-00199,Push Pins - v1,Office Supplies,Fasteners
+PROD-00200,Push Pins - v2,Office Supplies,Fasteners
+PROD-00201,Push Pins - v3,Office Supplies,Fasteners
+PROD-00202,Bubble Mailers - v1,Office Supplies,Envelopes
+PROD-00203,Bubble Mailers - v2,Office Supplies,Envelopes
+PROD-00204,Bubble Mailers - v3,Office Supplies,Envelopes
+PROD-00205,Business Envelopes - v1,Office Supplies,Envelopes
+PROD-00206,Business Envelopes - v2,Office Supplies,Envelopes
+PROD-00207,Business Envelopes - v3,Office Supplies,Envelopes
+PROD-00208,Clasp Envelopes - v1,Office Supplies,Envelopes
+PROD-00209,Clasp Envelopes - v2,Office Supplies,Envelopes
+PROD-00210,Clasp Envelopes - v3,Office Supplies,Envelopes
+PROD-00211,Window Envelopes - v1,Office Supplies,Envelopes
+PROD-00212,Window Envelopes - v2,Office Supplies,Envelopes
+PROD-00213,Window Envelopes - v3,Office Supplies,Envelopes
+PROD-00214,Address Labels - v1,Office Supplies,Labels
+PROD-00215,Address Labels - v2,Office Supplies,Labels
+PROD-00216,Address Labels - v3,Office Supplies,Labels
+PROD-00217,Shipping Labels - v1,Office Supplies,Labels
+PROD-00218,Shipping Labels - v2,Office Supplies,Labels
+PROD-00219,Shipping Labels - v3,Office Supplies,Labels
+PROD-00220,File Folder Labels - v1,Office Supplies,Labels
+PROD-00221,File Folder Labels - v2,Office Supplies,Labels
+PROD-00222,File Folder Labels - v3,Office Supplies,Labels
+PROD-00223,Price Tags - v1,Office Supplies,Labels
+PROD-00224,Price Tags - v2,Office Supplies,Labels
+PROD-00225,Price Tags - v3,Office Supplies,Labels
+PROD-00226,Tape Dispenser - v1,Office Supplies,Supplies
+PROD-00227,Tape Dispenser - v2,Office Supplies,Supplies
+PROD-00228,Tape Dispenser - v3,Office Supplies,Supplies
+PROD-00229,Utility Knife - v1,Office Supplies,Supplies
+PROD-00230,Utility Knife - v2,Office Supplies,Supplies
+PROD-00231,Utility Knife - v3,Office Supplies,Supplies
+PROD-00232,Heavy Duty Ruler - v1,Office Supplies,Supplies
+PROD-00233,Heavy Duty Ruler - v2,Office Supplies,Supplies
+PROD-00234,Heavy Duty Ruler - v3,Office Supplies,Supplies
+PROD-00235,Hole Punch - v1,Office Supplies,Supplies
+PROD-00236,Hole Punch - v2,Office Supplies,Supplies
+PROD-00237,Hole Punch - v3,Office Supplies,Supplies
